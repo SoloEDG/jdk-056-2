@@ -560,6 +560,59 @@ meter {
   margin: 5px 0;
   font: 10px var(--mono);
 }
+.emergency-layout {
+  grid-template-columns: 260px minmax(0, 1fr) 285px;
+}
+.assignment-list button {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+}
+.assignment-list button.red-row {
+  border-color: #ff5462;
+  color: #ff8a94;
+  background: rgba(255, 84, 98, 0.12);
+}
+.assignment-list button.selected-row {
+  border-color: var(--accent);
+  background: var(--hover);
+}
+.feasibility-notes {
+  margin: 10px 0 0;
+  padding-left: 16px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+.feasibility-notes li.warning {
+  color: #ffb9a5;
+}
+.reason-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10px;
+  margin-top: 8px;
+}
+.reason-table th,
+.reason-table td {
+  text-align: left;
+  padding: 6px 5px;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--mono);
+}
+.reason-table th {
+  color: var(--muted);
+  font-weight: 500;
+}
+.reason-table tr.chosen {
+  background: rgba(120, 220, 170, 0.12);
+  color: #a1e2c5;
+}
+.reason-table tr.blocked {
+  color: #ffb9a5;
+}
+.reason-table td.warning {
+  color: #ff8a94;
+}
 .radio-app {
   --base: #101a2d;
   --panel: #18243a;

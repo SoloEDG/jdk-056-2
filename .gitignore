@@ -9,3 +9,7 @@ node_modules/
 .env.*
 !.env.example
 !.env.sample
+
+# 应急冒烟脚本生成的记录
+tests/e2e-record.json
+tests/e2e-report.txt
